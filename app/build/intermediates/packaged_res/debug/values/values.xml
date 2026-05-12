@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FF6F00</color>
+    <color name="accent_light">#FFB74D</color>
+    <color name="amber_700">#FFA000</color>
+    <color name="background">#FFF8F4ED</color>
+    <color name="black">#FF000000</color>
+    <color name="card_bg">#FFFFFFFF</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="green_700">#388E3C</color>
+    <color name="primary">#2E7D32</color>
+    <color name="primary_dark">#1B5E20</color>
+    <color name="primary_light">#A5D6A7</color>
+    <color name="red_700">#D32F2F</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#616161</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="add_product">Add Product</string>
+    <string name="app_name">Kutira-Kushala</string>
+    <string name="business_name">Business Name</string>
+    <string name="call_now">📞 Call Owner Now</string>
+    <string name="capacity_unit">Unit (e.g., baskets/day)</string>
+    <string name="daily_capacity">Daily Capacity (number)</string>
+    <string name="description">Description</string>
+    <string name="edit_profile">Update Capacity / Profile</string>
+    <string name="email">Email</string>
+    <string name="filter_category">Filter Category</string>
+    <string name="gcm_defaultSenderId" translatable="false">647614022091</string>
+    <string name="google_api_key" translatable="false">AIzaSyA-Bvsgf9dg41DwZ0IeGe2eDJKFxFZ2onc</string>
+    <string name="google_app_id" translatable="false">1:647614022091:android:8fd4e0874380ca4036364e</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyA-Bvsgf9dg41DwZ0IeGe2eDJKFxFZ2onc</string>
+    <string name="google_storage_bucket" translatable="false">kutirakushala-58814.firebasestorage.app</string>
+    <string name="location">Location (City, State)</string>
+    <string name="login">Login</string>
+    <string name="owner_name">Owner Name</string>
+    <string name="password">Password</string>
+    <string name="phone">Phone Number</string>
+    <string name="pick_team_photo">Upload Team / Family Photo</string>
+    <string name="project_id" translatable="false">kutirakushala-58814</string>
+    <string name="search_hint">Search businesses, skills, location…</string>
+    <string name="signup_prompt">New here? Create Account</string>
+    <string name="skill_area">Skill Area (e.g., Basket Weaving)</string>
+    <string name="submit">Create Business Profile</string>
+    <string name="tagline">Micro-Factory Showcase</string>
+    <style name="CardSubtitle">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_secondary</item>
+    </style>
+    <style name="CardTitle">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/text_primary</item>
+    </style>
+    <style name="Theme.KutiraKushala" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorSecondaryVariant">@color/accent_light</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+    <style name="Theme.KutiraKushala.Splash" parent="Theme.KutiraKushala">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">@drawable/splash_background</item>
+    </style>
+</resources>

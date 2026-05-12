@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "C:\\Users\\pooja\\.gradle\\daemon\\8.2\\com.example.kutirakushala.app-mergeDebugResources-42:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\pooja\\.gradle\\daemon\\8.2\\com.example.kutirakushala.app-main-45:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.kutirakushala.app-mergeDebugResources-42:/layout/activity_login.xml",
+        "source": "com.example.kutirakushala.app-main-45:/layout/activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\pooja\\.gradle\\daemon\\8.2\\com.example.kutirakushala.app-mergeDebugResources-42:\\layout\\item_business_card.xml",
+        "source": "C:\\Users\\pooja\\.gradle\\daemon\\8.2\\com.example.kutirakushala.app-main-45:\\layout\\item_business_card.xml"
+    },
+    {
+        "merged": "C:\\Users\\pooja\\.gradle\\daemon\\8.2\\com.example.kutirakushala.app-mergeDebugResources-42:\\layout\\activity_splash.xml",
+        "source": "C:\\Users\\pooja\\.gradle\\daemon\\8.2\\com.example.kutirakushala.app-main-45:\\layout\\activity_splash.xml"
+    },
+    {
+        "merged": "C:\\Users\\pooja\\.gradle\\daemon\\8.2\\com.example.kutirakushala.app-mergeDebugResources-42:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\pooja\\.gradle\\daemon\\8.2\\com.example.kutirakushala.app-main-45:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\pooja\\.gradle\\daemon\\8.2\\com.example.kutirakushala.app-mergeDebugResources-42:\\layout\\fragment_my_business.xml",
+        "source": "C:\\Users\\pooja\\.gradle\\daemon\\8.2\\com.example.kutirakushala.app-main-45:\\layout\\fragment_my_business.xml"
+    },
+    {
+        "merged": "C:\\Users\\pooja\\.gradle\\daemon\\8.2\\com.example.kutirakushala.app-mergeDebugResources-42:\\layout\\activity_register_business.xml",
+        "source": "C:\\Users\\pooja\\.gradle\\daemon\\8.2\\com.example.kutirakushala.app-main-45:\\layout\\activity_register_business.xml"
+    },
+    {
+        "merged": "C:\\Users\\pooja\\.gradle\\daemon\\8.2\\com.example.kutirakushala.app-mergeDebugResources-42:\\layout\\activity_business_detail.xml",
+        "source": "C:\\Users\\pooja\\.gradle\\daemon\\8.2\\com.example.kutirakushala.app-main-45:\\layout\\activity_business_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\pooja\\.gradle\\daemon\\8.2\\com.example.kutirakushala.app-mergeDebugResources-42:\\layout\\activity_edit_profile.xml",
+        "source": "C:\\Users\\pooja\\.gradle\\daemon\\8.2\\com.example.kutirakushala.app-main-45:\\layout\\activity_edit_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\pooja\\.gradle\\daemon\\8.2\\com.example.kutirakushala.app-mergeDebugResources-42:\\layout\\fragment_directory.xml",
+        "source": "C:\\Users\\pooja\\.gradle\\daemon\\8.2\\com.example.kutirakushala.app-main-45:\\layout\\fragment_directory.xml"
+    },
+    {
+        "merged": "C:\\Users\\pooja\\.gradle\\daemon\\8.2\\com.example.kutirakushala.app-mergeDebugResources-42:\\layout\\activity_add_product.xml",
+        "source": "C:\\Users\\pooja\\.gradle\\daemon\\8.2\\com.example.kutirakushala.app-main-45:\\layout\\activity_add_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\pooja\\.gradle\\daemon\\8.2\\com.example.kutirakushala.app-mergeDebugResources-42:\\layout\\item_product_card.xml",
+        "source": "C:\\Users\\pooja\\.gradle\\daemon\\8.2\\com.example.kutirakushala.app-main-45:\\layout\\item_product_card.xml"
+    }
+]

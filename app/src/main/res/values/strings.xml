@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kutira-Kushala</string>
+    <string name="tagline">Micro-Factory Showcase</string>
+    <string name="login">Login</string>
+    <string name="signup_prompt">New here? Create Account</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="business_name">Business Name</string>
+    <string name="owner_name">Owner Name</string>
+    <string name="skill_area">Skill Area (e.g., Basket Weaving)</string>
+    <string name="location">Location (City, State)</string>
+    <string name="description">Description</string>
+    <string name="phone">Phone Number</string>
+    <string name="daily_capacity">Daily Capacity (number)</string>
+    <string name="capacity_unit">Unit (e.g., baskets/day)</string>
+    <string name="pick_team_photo">Upload Team / Family Photo</string>
+    <string name="submit">Create Business Profile</string>
+    <string name="search_hint">Search businesses, skills, location…</string>
+    <string name="filter_category">Filter Category</string>
+    <string name="add_product">Add Product</string>
+    <string name="edit_profile">Update Capacity / Profile</string>
+    <string name="call_now">📞 Call Owner Now</string>
+</resources>
