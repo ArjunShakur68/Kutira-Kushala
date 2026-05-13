@@ -40,7 +40,7 @@ KutiraKushala/
 ├── gradle.properties
 ├── app/
 │   ├── build.gradle
-│   ├── google-services.json   ← YOU MUST ADD THIS (see Firebase Setup below)
+│   ├── google-services.json
 │   ├── proguard-rules.pro
 │   └── src/main/
 │       ├── AndroidManifest.xml
@@ -75,88 +75,6 @@ KutiraKushala/
 │           └── xml/      (backup rules)
 ```
 
----
-
-## 🚀 How to Run (Step-by-Step)
-
-### 1. Open in Android Studio
-- Extract the ZIP.
-- Open Android Studio → **File → Open** → select the `KutiraKushala` folder.
-- Wait for Gradle sync. (If it asks to upgrade Gradle, accept.)
-
-### 2. Set up Firebase (MANDATORY — app needs this)
-1. Go to https://console.firebase.google.com/
-2. Click **Add Project** → name it `Kutira-Kushala` → continue.
-3. Inside the project click the **Android icon** to add an Android app.
-4. **Android package name**: `com.example.kutirakushala`  (must match exactly)
-5. Download the generated **`google-services.json`** file.
-6. Place it inside the `app/` folder (i.e. `KutiraKushala/app/google-services.json`).
-
-### 3. Enable Firebase services
-In the Firebase console for your project, enable:
-- **Authentication** → Sign-in method → enable **Email/Password**
-- **Firestore Database** → Create database → Start in **test mode**
-- **Storage** → Get started → Start in **test mode**
-
-(Test mode lets the app read/write freely. Move to proper rules before production.)
-
-### 4. Click **Run ▶️** in Android Studio
-- Pick an emulator or a real device with API 23+.
-- The app will build and launch.
-
----
-
-## 👤 First-Time Use
-
-1. **Splash** → **Login** screen.
-2. Tap **"New here? Create Account"** to sign up with email + password (≥ 6 chars).
-3. Fill in your **Business Profile** (name, owner, skill, location, photo, daily capacity).
-4. You land on the **Directory** — your business is now visible to everyone!
-5. Tap **My Business** (bottom nav) → **+ Add Product** to populate your catalog.
-6. Use **Update Capacity / Profile** to change the capacity meter weekly.
-7. Bulk buyers tap any business → tap **📞 Call Owner Now** to dial directly.
-
----
-
-## ✅ Success Criteria (per problem statement)
-
-| Requirement | Where it lives |
-|---|---|
-| Capacity Meter easily updatable | `EditProfileActivity` — week capacity field + toggle switch |
-| Search filter by Product Category | `DirectoryFragment` — category spinner + search bar |
-| Clean UI focused on products | CardView-based list (`item_business_card.xml`, `item_product_card.xml`) |
-
----
-
-## 🔒 Production Firestore Rules (recommended)
-
-```javascript
-rules_version = '2';
-service cloud.firestore {
-  match /databases/{database}/documents {
-    match /businesses/{uid} {
-      allow read: if true;
-      allow write: if request.auth != null && request.auth.uid == uid;
-    }
-    match /products/{pid} {
-      allow read: if true;
-      allow create, update, delete: if request.auth != null
-        && request.auth.uid == request.resource.data.businessId;
-    }
-  }
-}
-```
-
----
-
-## 🐛 Troubleshooting
-
-- **`google-services.json` missing error** → re-download from Firebase console.
-- **Auth failure** → make sure Email/Password sign-in is enabled in Firebase.
-- **Photo upload fails** → check Storage rules are in test mode; the app still saves the business without the photo.
-- **Gradle sync fails** → File → Invalidate Caches & Restart.
-
----
 
 ## 💚 Impact Goals
 
